@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Playground",
+  "description": "A local-first system prompt and input testing playground with OpenRouter integration, IndexedDB caching, side-by-side comparison, and export/import capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
